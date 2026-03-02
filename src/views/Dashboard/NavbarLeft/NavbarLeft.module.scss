@@ -1,0 +1,134 @@
+.navbar{
+
+    padding: 15px;
+    min-width: 225px;
+    display: flex;
+    flex-direction: column;
+    position: static;
+    gap: 25px;
+    min-height: 100vh;
+    background-color: var(--color-dash-left-navbg);
+    color: var(--color-surface);
+
+    .title{
+
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        margin-bottom: 35px;
+        cursor: pointer;
+
+        .icon{
+
+            width: 35px;
+            height: 35px;
+            padding: 5px;
+            border-radius: 5px;
+            background-color: var(--color-primary);
+
+        }
+
+        .name{
+
+            font-size: 22px;
+            
+        }
+
+    }
+
+    .list{
+
+        display: flex;
+        flex-direction: column;
+        list-style-type: none;
+        gap: 10px;
+
+        .item{
+
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+            cursor: pointer;
+
+            .itemName{
+                
+                font-size: 18px;
+
+            }
+
+            .itemIcon{
+
+             width: 20px;
+             height: 20px;
+
+            }
+
+           
+        }
+
+
+        .item:hover{
+
+            background-color: white;
+            color: black;
+            border-radius: 15px;
+
+        }
+        
+
+    }
+
+    .options{
+
+        margin-top: auto;
+        margin-bottom: 35px;
+
+        .option{
+
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            cursor: pointer;
+            padding: 10px;
+
+            .icon{
+
+                width: 20px;
+                height: 20px;
+    
+            }
+    
+            .name{
+    
+                font-size: 18px;
+                
+            }
+
+
+
+        }
+
+        .option:hover{
+
+            background-color: white;
+            color: black;
+            border-radius: 15px;
+
+        }
+        
+
+    }
+    
+
+}
+
+@media screen and (max-width:1024px) {
+
+    .navbar{
+
+        display:none;
+
+    }
+    
+}

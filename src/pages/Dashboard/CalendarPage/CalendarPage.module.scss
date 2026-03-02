@@ -1,0 +1,202 @@
+.main{
+
+    flex: 1;
+    background-color: var(--color-dash-right-bg);
+    padding: 25px;
+
+    .content{
+
+        display: flex;
+        gap: 25px;
+        margin-top: 25px;
+        align-items: center;
+
+        .calendar{
+    
+            flex: 2.5;
+            padding: 25px;
+            
+
+             :global(.react-calendar__tile) {
+                height: 80px; 
+            }
+          
+    
+        }
+
+        .modules{
+
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            .dateNow{
+
+                padding: 25px;
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                border-radius: 15px;
+                background-color: var(--color-dash-card-bg);
+
+                .date{
+
+                    font-size: 22px;
+                    font-weight: bold;
+                    color: var(--color-surface);
+
+                }
+
+                .message{
+
+                    font-size: 18px;
+                    color: var(--color-muted);
+
+                }
+
+            }
+
+            .event{
+
+                padding: 25px;
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                border-radius: 15px;
+                background-color: var(--color-dash-card-bg);
+
+                .title{
+
+                    font-size: 22px;
+                    font-weight: bold;
+                    color: var(--color-surface);
+
+                }
+
+                .events{
+
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    .element{
+
+                        font-size: 18px;
+                        color: var(--color-surface);
+                        margin-left: 10px;
+
+                    }
+
+                }
+
+            }
+
+            .upcoming{
+
+                padding: 25px;
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                border-radius: 15px;
+                background-color: var(--color-dash-card-bg);
+
+                .title{
+
+                    font-size: 22px;
+                    font-weight: bold;
+                    color: var(--color-surface);
+
+                }
+
+                .list{
+
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    .elementList{
+
+                        margin-left: 10px;
+
+                        .place{
+
+                            color: var(--color-surface);
+
+                        }
+
+                        .date{
+
+                            color: var(--color-muted);
+                            
+                        }
+
+                    }
+
+                }
+
+            }
+
+        }
+
+    }
+
+}
+
+@media screen and (max-width:1024px) {
+
+    .main{
+
+        .content{
+
+            flex-direction: column;
+
+            .calendar{
+
+                width: 100%;
+
+                :global(.react-calendar__tile) {
+                    height: 60px; 
+                }
+
+            }
+
+            .modules{
+
+                width: 100%;
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+
+            }
+
+        }
+
+    }
+    
+}
+
+@media screen and (max-width:768px){
+
+    .main{
+
+        .content{
+
+            .modules{
+
+                flex-direction: column;
+                text-align: center;
+
+                .list , .events{
+
+                    list-style-type: none;
+
+                }
+
+            }
+
+        }
+
+    }
+
+}

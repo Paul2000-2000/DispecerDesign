@@ -1,0 +1,28 @@
+:root {
+    --color-primary: #2563EB;        
+    --color-primary-600: #2563EB;
+    --color-primary-800: #1E40AF;
+  
+    --color-bg: #F3F4F6;
+    --color-surface: #FFFFFF;
+    --color-text: #111827;
+    --color-muted: #6B7280;
+  
+    --color-success: #16A34A;
+    --color-warning: #F59E0B;
+    --color-danger: #DC2626;
+
+    --color-available :#22b357;
+    --color-use : #cf8505;
+    --color-undergoing: #f83232;
+
+    --color-bg-second:#6ca1dd;
+  
+    --color-card-border: rgba(18, 24, 39, 0.06);
+
+
+    --color-dash-left-navbg:#101624;
+    --color-dash-right-bg:#161B25;
+    --color-dash-card-bg:#1C2230;
+    --color-dash-card-border:#242B38;
+  }

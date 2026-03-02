@@ -1,0 +1,165 @@
+.statistics{
+
+    display: flex;
+    gap: 25px;
+    
+
+    .modules {
+        flex: 1;
+        padding: 25px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+        border-radius: 25px;
+        min-height: 85vh;
+        background-color:var(--color-bg-second);
+        
+      
+        .title {
+          font-size: 20px;
+          font-weight: bold;
+          margin-bottom: 15px;
+        }
+      
+        .item {
+          font-size: 16px;
+          cursor: pointer;
+          transition: color 0.2s, background-color 0.2s;
+          padding: 15px;
+          border-radius: 5px;
+          background-color: white;
+          width: 300px;
+          display: flex;
+          flex-direction: column;
+          gap: 5px;
+          border-radius: 25px;
+
+          .label{
+
+            color: black;
+            font-weight: bold;
+            font-size: 16px;
+
+          }
+
+          .number{
+
+            font-size: 22px;
+            font-weight: bold;
+            color: var(--color-primary);
+
+          }
+
+        }
+      
+      }
+      
+      .modulesInfo {
+        flex: 4;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding: 35px;
+        border-radius: 25px;
+        background-color: var(--color-bg);
+        color: var(--color-text);
+
+        .info{
+
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+            align-items: center;
+
+            .title {
+                font-size: 22px;
+                font-weight: bold;
+                color: black;
+              }
+
+            .status{
+
+                display: flex;
+                gap: 15px;
+
+                .add{
+
+                  padding: 10px 15px;
+                  color: var(--color-surface);
+                  background-color:  var(--color-primary);
+                  border-radius: 25px;
+                  cursor: pointer;
+                  border: none;
+                  font-size: 15px;
+      
+              }
+
+                .active , .inactive{
+
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+
+                }
+
+            }
+            
+
+        }
+      
+      
+  
+
+        .actions{
+
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            .action{
+
+                width: 25px;
+                height: 25px;
+                cursor: pointer;
+
+            }
+
+        }
+      
+       
+      }
+      
+
+}
+
+@media screen and ( max-width: 1024px) {
+
+    .statistics{
+
+        flex-direction: column;
+
+        .modules{
+
+            min-height: 255px;
+
+        }
+
+    }
+    
+}
+
+@media screen and ( max-width: 550px){
+
+
+    .statistics{
+  
+      .modulesInfo{
+  
+        padding: 5px;
+  
+      }
+  
+    }
+  
+  }

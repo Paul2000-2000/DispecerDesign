@@ -1,0 +1,56 @@
+@media screen and ( max-width: 954px) {
+
+    .listResp{
+
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+      height: calc( 100vh - 40px);
+      width: calc( 100vw - 20px);
+      list-style-type: none;
+      align-items: center;
+      justify-content: center;
+
+      .close{
+
+        position: absolute;
+        top: 25px;
+        right: 25px;
+        color: black;
+        width: 25px;
+        height: 25px;
+
+      }
+
+      .tab{
+
+          font-size: 22px;
+          cursor: pointer;
+
+      }
+
+      .tabActive{
+
+          font-size: 22px;
+          cursor: pointer;
+          color: var(--color-primary);
+
+      }
+
+      .tab:hover{
+
+          font-size: 18px;
+          color: var(--color-primary);
+
+      }
+
+      .tabActive:hover{
+
+          font-size: 18px;
+          color: var(--color-primary);
+
+      }
+
+  }
+    
+}

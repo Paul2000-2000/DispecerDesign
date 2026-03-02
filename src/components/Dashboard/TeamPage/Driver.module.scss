@@ -1,0 +1,88 @@
+.element{
+
+    background-color: var(--color-dash-card-bg);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+
+    .elementChara{
+
+        display: flex;
+        gap: 15px;
+        align-items: center;
+        justify-content: space-around;
+        padding: 10px;
+
+        .abbreviation{
+
+            padding: 15px;
+            background-color: var(--color-primary);
+            color: var(--color-surface);
+            font-weight: bold;
+            border-radius: 15px;
+            font-size: 22px;
+
+        }
+
+        .elementInfo{
+
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            .name{
+
+                font-weight: bold;
+                color: var(--color-surface);
+                font-size: 20px;
+
+            }
+
+            .license{
+
+                color: var(--color-muted);
+                font-size: 17px;
+
+            }
+
+            .status{
+
+                font-size: 17px;
+                color: var(--color-primary-800);
+
+            }
+
+        }
+
+    }
+
+    .elementAct{
+
+        display: flex;
+        gap: 15px;
+        align-items: center;
+        justify-content: space-around;
+        padding: 10px;
+
+        .info{
+
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            color: var(--color-muted);
+            font-size: 18px;
+
+        }
+
+        .rate{
+
+            font-size: 18px;
+            color: var(--color-use);
+
+        }
+
+    }
+
+}

@@ -1,0 +1,155 @@
+.navbar{
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 15px;
+
+    .title{
+
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        cursor: pointer;
+
+        .icon{
+
+            width: 35px;
+            height: 35px;
+            color: var(--color-primary);
+
+        }
+
+        .name{
+
+            font-size: 22px;
+            font-weight: 400;
+            color: var(--color-primary);
+
+        }
+
+    }
+
+    .dashboard{
+
+        cursor: pointer;
+        padding: 10px 25px;
+        border: none;
+        color: var(--color-surface);
+        border-radius: 25px;
+        background-color: var(--color-primary);
+
+    }
+
+   
+
+}
+
+.statistics{
+
+    display: flex;
+    gap: 25px;
+    
+
+    .modules {
+        flex: 1;
+        padding: 25px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+        min-height: 85vh;
+        background-color: var(--color-primary-600);
+        color: var(--color-surface);
+        border-radius: 25px;
+      
+      
+        .item {
+          font-size: 16px;
+          cursor: pointer;
+          transition: color 0.2s, background-color 0.2s;
+          padding: 5px 10px;
+          border-radius: 5px;
+        }
+      
+        .item:hover {
+          background-color: var(--color-primary-800);
+          color: var(--color-surface);
+        }
+      }
+      
+
+      .modulesInfo {
+        flex: 4;
+
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+        padding: 35px;
+        background-color: var(--color-bg);
+        color: var(--color-text);
+        border-radius: 25px;
+
+        .module {
+          display: flex;
+          gap: 15px;
+          flex-direction: column;
+  
+          padding: 20px;
+          border-radius: 12px;
+  
+          background: var(--color-bg-secondary); 
+          box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.12); 
+          transition: all 0.25s ease;
+  
+          &:hover {
+              transform: translateY(-4px);
+              box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.18);
+          }
+  
+          .info {
+              font-size: 18px;
+          }
+  
+          .number {
+              font-size: 18px;
+              font-weight: bold;
+              color: var(--color-primary);
+          }
+      }
+        
+      }
+      
+}
+
+
+@media screen and ( max-width: 1024px) {
+
+    .statistics{
+
+        flex-direction: column;
+
+        .modules{
+
+            min-height: 255px;
+
+        }
+
+    }
+    
+}
+
+@media screen and ( max-width: 768px) {
+
+    .statistics{
+
+        .modulesInfo{
+
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: 2;
+
+        }
+
+    }
+    
+}

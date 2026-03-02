@@ -1,0 +1,243 @@
+.main{
+
+    flex: 1;
+    background-color: var(--color-dash-right-bg);
+    padding: 25px;
+
+    .content{
+
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        margin-top: 25px;
+
+        .overview{
+
+            display: flex;
+            gap: 25px;
+            min-height: 40vh;
+           
+
+            .revenue{
+                
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                flex: 2;
+                border-radius: 25px;
+                padding: 25px;
+                background-color: var(--color-dash-card-bg);
+
+                .header{
+
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+
+                    .title{
+
+                        font-weight: bold;
+                        color: var(--color-surface);
+                        font-size: 22px;
+
+                    }
+
+                    .time{
+
+                        display: flex;
+                        gap: 5px;
+                        align-items: center;
+                        padding: 5px 15px;
+                        font-size: 16px;
+                        color: var(--color-surface);
+
+                    }
+
+                }
+
+                .overviewCards{
+
+                    list-style-type: none;
+                    display: grid;
+                    grid-template-columns: repeat(3,1fr);
+                    grid-row: 1;
+                   
+                    gap: 15px;
+
+                    .overviewCard{
+
+                        background-color:var(--color-dash-card-border);
+                        display: flex;
+                        flex-direction: column;
+                        padding: 15px;
+                        border-radius: 15px;
+                        gap: 10px;
+
+                        .info{
+
+                            display: flex;
+                            gap: 10px;
+                            align-items: center;
+
+                            .infoIcon{
+
+                                color: var(--color-surface);
+                                width: 20px;
+                                height: 20px;
+
+                            }
+
+                            .label{
+
+                                color: var(--color-muted);
+                                font-size: 14px;
+                                
+                            }
+
+                        }
+
+                        .number{
+
+                            color: var(--color-surface);
+                            font-size: 17px;
+
+                        }
+
+                    }
+
+                }
+
+            }
+
+            .activity{
+
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 25px;
+                padding: 25px;
+                background-color: var(--color-dash-card-bg);
+                border-radius: 25px;
+
+                .title{
+
+                    font-size: 22px;
+                    font-weight: bold;
+                    color: var(--color-surface);
+
+                }
+
+                .activityList{
+
+                    display: flex;
+                    flex-direction: column;
+                    gap: 25px;
+                    
+
+                    .activityItem{
+
+                        list-style-type: none;
+                        display: flex;
+                        gap: 10px;
+                        
+
+                        .activityIcon{
+
+                            padding: 5px;
+                            border-radius:20px;
+                            width: 35px;
+                            height: 35px;
+                            background-color: var(--color-dash-card-bg);
+                            color: var(--color-surface);
+
+                        }
+
+                        .info{
+
+                            display: flex;
+                            flex-direction: column;
+                            gap: 5px;
+
+                            .description{
+
+                                color: var(--color-surface);
+                                font-size: 18px;
+
+                            }
+
+                            .time{
+
+                                color: var(--color-muted);  
+                                font-size: 16px;
+
+                            }
+
+                        }
+
+                    }
+
+                }
+
+            }
+
+        }
+
+        
+
+    }
+    
+
+}
+
+@media screen and (max-width:1024px) {
+
+    .main{
+
+        .content{
+
+            .overview{
+
+                flex-direction: column;
+
+            }
+
+        }
+
+    }
+
+}
+
+@media screen and (max-width:768px){
+
+    .main{
+
+        .content{
+
+            .overview{
+
+                .revenue{
+
+                    .overviewCards{
+
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+
+                        .overviewCard{
+
+                            width: 65%;
+
+                        }
+
+                    }
+
+                }
+
+            }
+
+        }
+        
+    }
+
+}

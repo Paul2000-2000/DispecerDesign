@@ -1,0 +1,110 @@
+.activeTrips{
+
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: var(--color-dash-card-bg);
+
+    .header{
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .title{
+
+            font-weight: bold;
+            color: var(--color-surface);
+            font-size: 22px;
+
+        }
+
+        .action{
+
+            display: flex;
+            gap: 5px;
+            align-items: center;
+            padding: 5px 15px;
+            font-size: 16px;
+            color: var(--color-primary);
+            cursor: pointer;
+
+        }
+
+    }
+
+    .list{
+
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        list-style-type: none;
+
+        .element{
+
+            display: grid;
+            grid-template-columns: repeat(5,1fr);
+            
+
+            .elementRoute {
+
+                color: var(--color-surface);
+                margin-right: 15px;
+
+            }
+
+            .elementDriver{
+
+                color: var(--color-use);
+
+            }
+
+            .elementTruck{
+
+                color: var(--color-muted);
+
+            }
+
+            .elementStatus{
+
+                color:var(--color-primary-600);
+
+            }
+
+            .elementRevenue{
+
+                color: var(--color-success);
+
+            }
+
+        }
+
+    }
+
+}
+
+@media screen and (max-width:768px) {
+
+    .activeTrips{
+
+        .list{
+
+            gap: 25px;
+
+            .element{
+
+                grid-template-columns: repeat(3,1fr);
+                grid-template-rows: 2;
+                gap: 15px;
+                align-items: center;
+
+            }
+
+        }
+
+    }
+    
+}

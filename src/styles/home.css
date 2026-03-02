@@ -1,0 +1,16 @@
+.page{
+
+    padding: 20px;
+    
+}
+
+.pageContent{
+
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+

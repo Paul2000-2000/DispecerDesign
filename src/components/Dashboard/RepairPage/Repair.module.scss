@@ -1,0 +1,147 @@
+.repair{
+
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: space-between;
+    border: solid 1px var(--color-primary);
+    border-radius: 15px;
+    background-color: var(--color-dash-card-bg);
+    padding: 25px;
+
+    .item{
+
+        display: flex;
+        gap: 15px;
+        align-items: center;
+
+        .itemIcon{
+
+            width: 55px;
+            height: 55px;
+            padding: 5px;
+            color: var(--color-surface);
+            background-color: var(--color-primary-800);
+            
+
+        }
+
+        .itemInfo{
+
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+
+            .title{
+                
+                font-weight: bold;
+                color: var(--color-surface);
+                font-size: 18px;
+
+            }
+
+            .status{
+                
+                color: var(--color-primary);
+               
+
+            }
+
+            .message{
+
+                color: var(--color-muted);
+
+            }
+
+            .info{
+
+                display: flex;
+                gap: 5px;
+
+                .truck , .mechanic , .date{
+
+                    font-size: 16px;
+                    color: var(--color-surface);
+
+                }
+
+            }
+
+        }
+
+    }
+
+    .parts{
+
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        .partsTitle{
+
+            font-size: 16px;
+            color: var(--color-muted);
+
+        }
+
+        .list{
+
+            list-style-type: none;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+
+            .listItems{
+
+                color: var(--color-surface);
+
+            }
+
+        }
+
+
+    }
+
+    .costTotal{
+
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        .costTitile{
+
+            font-size: 16px;
+            color: var(--color-muted);
+
+        }
+
+        .cost{
+
+            color: var(--color-surface);
+            font-size: 20px;
+
+        }
+
+    }
+
+}
+
+@media screen and (max-width:768px){
+
+    .repair{
+
+        flex-wrap: wrap;
+        gap: 35px;
+
+        .item {
+            flex: 2;
+        }
+        
+        .parts,
+        .costTotal {
+            flex: 1;
+        }
+
+    }
+
+}

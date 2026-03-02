@@ -1,0 +1,125 @@
+.main{
+
+    flex: 1;
+    background-color: var(--color-dash-right-bg);
+    padding: 25px;
+    
+
+    .content{
+
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 25px;
+
+        .upContent{
+            
+            display: flex;
+            gap: 5px;
+
+            .search{
+
+                border-radius: 15px;
+                width: 45%;
+                padding: 10px;
+                font-size: 18px;
+                color: var(--color-surface);
+                background-color: var(--color-dash-card-bg);
+                border: none;
+
+            }
+
+            .filters{
+
+                display: flex;
+                gap: 5px;
+                align-items: center;
+
+                .filter{
+
+                    border-radius: 15px;
+                    padding: 10px 20px;
+                    font-size: 18px;
+                    color: var(--color-muted);
+                    background-color: var(--color-dash-card-bg);
+                    cursor: pointer;
+
+                }
+
+                .filters{
+
+                    border-radius: 15px;
+                    padding: 10px 20px;
+                    font-size: 18px;
+                    color: var(--color-surface);
+                    background-color: var(--color-primary);
+                    cursor: pointer;
+
+                }
+
+
+            }
+
+        }
+
+        .repairs{
+
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+           
+
+            
+        
+        
+        }
+
+    }
+
+
+}
+
+
+@media screen and (max-width:1024px) {
+
+
+    .main{
+
+    .content{
+
+        .upContent{
+
+            flex-direction: column;
+            align-items: center;
+
+            .search{
+
+                width: 65%;
+
+            }
+
+        }
+
+        
+    }
+    
+   }
+}
+
+@media screen and (max-width:655px) {
+
+
+    .main{
+
+    .upContent{
+
+        .filters{
+
+            flex-direction: column;
+
+        }
+
+    }
+    
+   }
+}

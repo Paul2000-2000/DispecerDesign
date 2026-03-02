@@ -1,0 +1,60 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+  
+  .formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #444;
+  }
+  
+  .inputText,
+  .inputNumber {
+    height: 40px;
+    padding: 0 12px;
+    border-radius: 8px;
+    border: 1px solid #dcdcdc;
+    font-size: 14px;
+    transition: 0.2s ease;
+  }
+  
+  .inputText:focus,
+  .inputNumber:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+  }
+  
+  .action {
+    height: 42px;
+    border-radius: 8px;
+    border: none;
+    background-color: #3b82f6;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+  }
+  
+  .action:hover {
+    background-color: #2563eb;
+  }
+
+
+  .fieldError {
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 4px;
+  }
+  
+  .inputError {
+    border: 1px solid #dc2626;
+  }

@@ -1,0 +1,112 @@
+.navbar{
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 15px;
+    margin-bottom: 25px;
+
+    .title{
+
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        cursor: pointer;
+
+        .icon{
+
+            width: 35px;
+            height: 35px;
+            color: var(--color-primary);
+
+        }
+
+        .name{
+
+            font-size: 22px;
+            font-weight: bold;
+
+        }
+
+    }
+
+    .list{
+
+        display: flex;
+        gap: 20px;
+        list-style-type: none;
+        align-items: center;
+
+        .tab{
+
+            font-size: 16px;
+            cursor: pointer;
+
+        }
+
+        .tabActive{
+
+            font-size: 16px;
+            cursor: pointer;
+            color: var(--color-primary);
+
+        }
+
+        .tab:hover{
+
+            font-size: 18px;
+            color: var(--color-primary);
+
+        }
+
+        .tabActive:hover{
+
+            font-size: 18px;
+            color: var(--color-primary);
+
+        }
+
+
+    }
+
+    .menu, .close , .listResp{
+
+      display: none;
+
+    }
+
+}
+
+@media screen and ( max-width: 954px) {
+
+
+    .navbar{
+
+        .list{
+
+            display: none;
+
+        }
+
+        .menu{
+
+          display: block;
+          color: black;
+          width: 25px;
+          height: 25px;
+
+        }
+
+    }
+    
+  }
+
+@media screen and ( max-width: 500px){
+
+    .navbar{
+  
+      padding: 5px;
+  
+    }
+  
+  }
